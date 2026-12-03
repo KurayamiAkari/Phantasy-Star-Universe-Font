@@ -22,10 +22,6 @@ project turns those glyphs into a normal installable font.
 - Monochrome fallback outlines for apps without COLRv1 support
 - Regular weight (400), no synthetic boldness
 
-## Build it from your own game files
-
-This repo does **not** include any SEGA game data.
-
 ## Install
 
 - **Windows:** right-click the `.ttf` → *Install*
@@ -41,6 +37,8 @@ solid single-shade outlines instead of the 4-shade look.
 - TrueType conversion and tooling: KurayamiAkari (暗闇灯)
 
 ## Legal / takedown
+
+This repo does **not** include any SEGA game data.
 
 This is an unofficial fan conversion for personal, non-commercial use.
 If you are a rights holder and want something removed, please open an issue
